@@ -1,6 +1,6 @@
 cask "localvoice" do
-  version "1.3.0"
-  sha256 "24a1cf4ac77661b3edc9781061b14fca510e940c59b5085b719ca31d53b7b98d"
+  version "1.4.0"
+  sha256 "6b86e97efb434c5de48bfda14f69ace08a2f46a96cfd9dda6c20dc235fbc8b71"
 
   url "https://github.com/Schereo/localvoice/releases/download/v#{version}/LocalVoice-v#{version}-arm64.dmg"
   name "LocalVoice"
